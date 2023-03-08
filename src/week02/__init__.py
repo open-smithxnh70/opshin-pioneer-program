@@ -1,5 +1,3 @@
-from pathlib import Path
+from src.utils.paths import get_week_paths
 
-assets_dir = Path(__file__).parent.joinpath("assets")
-homework_dir = Path(__file__).parent.joinpath("homework")
-lecture_dir = Path(__file__).parent.joinpath("lecture")
+assets_dir, homework_dir, lecture_dir = get_week_paths(__file__)
