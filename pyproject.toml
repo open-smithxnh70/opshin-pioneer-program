@@ -8,7 +8,7 @@ packages = [{include = "src"}]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<3.12"
-opshin = "^0.23.0"
+opshin = "^0.24.1"
 pycardano = "^0.12.0"
 click = "^8.1.7"
 pyaiken = {version = "^0.5.1"}
